@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.parquet
+*.csv
+.DS_Store
